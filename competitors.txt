@@ -1,0 +1,6 @@
+1,Phelps_Jack,23,male
+2,Ryder_Miles,39,male
+3,Atherton_Trish,55,female
+4,Wheeler_Finn,20,male
+5,Waters_Chase,18,female
+6,  _Gffdfg,23,female
